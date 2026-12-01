@@ -10,8 +10,32 @@ PC preview), **compiled** (artifacts built), **published** (on GitHub), **tested
 
 ## [Unreleased]
 
+### Changed
+
+- **Car app 0.2.32: the kit's new look and cluster-render 0.8.19's client.** The app kit as
+  upstream has it at idrive7-apps fcee7de: tabs, buttons, choices and badges in normal case, the
+  chosen one lit from below, and an app's touch areas sent again when the renderer connects. The
+  renderer's client is cluster-render 0.8.19's, copied as it is; its cut-outs (a window through
+  every layer) are not used. Compiled as an offline preview and checked on Node 8; **not tested
+  in a vehicle**.
+- Dependencies: Tauri 2.12.7 with its plugins and tools, Vite 8.4, lucide-react 1.82, Prettier
+  3.10, typescript-eslint 8.74, and `actions/upload-artifact` 7 in the build workflow.
+
+### Fixed
+
+- The format check of the repository passes again: `apps/idv7lol/app.json` and `shaders.js`,
+  which the theme build writes, are now written in the repository's format.
+
 ### Added
 
+- **A community theme: Giallo** (`themes/community/ct-giallo`). A hooded rev counter with a yellow
+  band between two round pods: the speed in gold, the drive mode, the gear, the clock and the
+  outside temperature inside the dial, boost, oil, coolant and oil pressure with slim gold bars in
+  the left pod, the tyre pressures round the car's own gear display with the fuel and the range in
+  the right one. Red, silver and gunmetal dials are palettes. Converted by hand from Cluster
+  Themes 0.31.5 (MIT, see `themes/community/README.md`); 56 themes in all. It comes by the online
+  store or a USB stick, not with the car app. Tested locally (validated, drawn with the car engine
+  on a PC); **not tested in a vehicle**.
 - **A community theme: Hexa** (`themes/community/ct-hexa`). A wide glass rev arc of 23 blocks over
   a floor of lit hex tiles, the gear in red and the speed in the black well under it, boost,
   coolant, oil and intake in glass panels on the left, the drive mode, power, torque, the fuel and
